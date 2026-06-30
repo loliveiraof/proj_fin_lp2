@@ -31,3 +31,14 @@ build/
 
 ### VS Code ###
 .vscode/
+
+node_modules/
+.angular/
+dist/
+target/
+.gradle/
+.settings/
+.classpath
+.project
+.DS_Store
+*.class
